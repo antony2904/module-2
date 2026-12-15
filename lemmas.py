@@ -4,7 +4,7 @@ nltk.download('wordnet')
 stemmer = PorterStemmer()
 lemmatizer = WordNetLemmatizer()
 
-words = ["changing", "studies", "better", "running","travelling","riding","comming"]
+words = ["changing", "studies", "better", "running","travelling","riding","coming"]
 
 print("Stems: ", [stemmer.stem(w) for w in words])
 # Output: ['chang', 'studi', 'better', 'run']
@@ -17,7 +17,7 @@ print("Lemmas:", [
     lemmatizer.lemmatize("running", pos="v"),
     lemmatizer.lemmatize("travelling", pos="v"),
     lemmatizer.lemmatize("riding", pos="a"),
-    lemmatizer.lemmatize("comming", pos="v"),
+    lemmatizer.lemmatize("coming", pos="v"),
 
 
 
